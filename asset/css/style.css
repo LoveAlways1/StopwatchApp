@@ -1,0 +1,128 @@
+:root {
+    --bg-color: rgb(75, 13, 75);
+    --container-bg: hsl(300, 65%, 74%);
+    --text-color: white;
+    --display-bg: rgb(198, 57, 141);
+    --btn-pink: pink;
+    --btn-lavender: #be18be;
+    --btn-grey: grey;
+    --btn-brown: #9e656577;
+    --btn-shadepink: rgb(240, 57, 167);
+}
+
+body.light {
+    --bg-color: rgb(212, 227, 226);
+    --container-bg: #e9dd9db8;
+    --text-color: white;
+    --display-bg: rgb(190, 127, 175);
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    color: var(--text-color);
+    background-color: var(--bg-color);
+    font-family: Arial, Helvetica, sans-serif
+}
+
+.container {
+    text-align: center;
+    background: var(--container-bg);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0px 5px 20px rgb(196, 5, 126);
+    max-width: 600px;
+    width: 90%;
+}
+
+#timer-display {
+font-size: 2.5rem;
+font-weight: bolder;
+margin-bottom: 20px;
+padding: 15px 30px;
+letter-spacing: 2px;
+background: var(--display-bg);
+border-radius: 10px;
+border: 2px solid #2e1623;
+}
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 10px;
+    gap: 20px;
+}
+
+button {
+    padding: 3px 5px;
+    font-size: 2rem;
+    font-weight: bold;
+    color: var(--text-color);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.5s ease;
+    margin: 5px;
+}
+
+button:hover { 
+    transform: scale(1.05);
+}
+
+#start { background: var(--btn-lavender);}
+#stop { background: var(--btn-brown);}
+#reset { background: var(--btn-pink);}
+#lap { background: var(--btn-grey);}
+#theme { background: var(--btn-shadepink);}
+
+
+#laps {
+    max-height: 150px;
+    overflow-y: auto;
+    text-align: center;
+    margin-top: 10px;
+    padding: 0;
+    list-style: none;
+}
+
+#lap li {
+    padding: 5px 10px;
+    background: silver;
+}
+
+.heading {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 50px;
+    background: rgb(190, 127, 175);        
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.4);
+    z-index: 1000;
+}
+
+.projectName {
+    font-size: 1.2rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.studentID {
+    position: absolute;  
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+.container {
+    margin-top: 70px;
+}
